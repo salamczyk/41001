@@ -1,0 +1,10 @@
+# Data: large and re-downloadable with scripts/get_crimes.sh + scripts/to_parquet.py
+data/
+
+# Python environment and caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
